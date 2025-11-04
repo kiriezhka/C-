@@ -1,0 +1,17 @@
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\bin\Debug\net6.0-windows\texttrainer.exe
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\bin\Debug\net6.0-windows\texttrainer.deps.json
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\bin\Debug\net6.0-windows\texttrainer.runtimeconfig.json
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\bin\Debug\net6.0-windows\texttrainer.dll
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\bin\Debug\net6.0-windows\texttrainer.pdb
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.csproj.AssemblyReference.cache
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.Form1.resources
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.csproj.GenerateResource.cache
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.AssemblyInfoInputs.cache
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.AssemblyInfo.cs
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.csproj.CoreCompileInputs.cache
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.dll
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\refint\texttrainer.dll
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.pdb
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\texttrainer.genruntimeconfig.cache
+C:\Users\Bogdan\source\repos\texttrainer\texttrainer\obj\Debug\net6.0-windows\ref\texttrainer.dll
