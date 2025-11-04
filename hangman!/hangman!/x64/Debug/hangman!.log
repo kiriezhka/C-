@@ -1,0 +1,6 @@
+﻿  hangman!.cpp
+C:\Users\Bogdan\Desktop\hangman!\hangman!\hangman!.cpp(222,19): warning C4584: Ui: базовый класс "Hangman" уже является базовым классом для "Game"
+C:\Users\Bogdan\Desktop\hangman!\hangman!\hangman!.cpp(9,7): message : см. объявление "Hangman"
+C:\Users\Bogdan\Desktop\hangman!\hangman!\hangman!.cpp(38,7): message : см. объявление "Game"
+C:\Users\Bogdan\Desktop\hangman!\hangman!\hangman!.cpp(255,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  hangman!.vcxproj -> C:\Users\Bogdan\Desktop\hangman!\x64\Debug\hangman!.exe
